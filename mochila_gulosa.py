@@ -2,7 +2,7 @@
 Problema da Mochila 0/1 (0/1 Knapsack Problem)
 Estrategia algoritmica: Heuristica Gulosa (Greedy)
 
-Autor: <SEU NOME COMPLETO AQUI>
+Autor: Pedro Cássio Leal de Sousa
 Disciplina: Topicos Especiais em Computacao - 2026.1
 Professor: Joao Paulo - IFPI Campus Picos
 
