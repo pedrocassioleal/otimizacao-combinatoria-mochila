@@ -1,7 +1,7 @@
 # Problema da Mochila 0/1 — Heurística Gulosa
 
 ## Identificação do aluno
-Nome completo: **\<SEU NOME COMPLETO AQUI\>**
+Nome completo: **Pedro Cássio Leal de Sousa**
 
 Disciplina: Tópicos Especiais em Computação — 2026.1
 Professor: João Paulo — IFPI Campus Picos
